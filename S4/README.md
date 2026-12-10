@@ -13,7 +13,9 @@
 * [Ex 8 p. 67](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S4/Exo8p.67.ipynb)
 * [Ex 9 p. 67](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S4/Exo9p.67.ipynb) => [](EXO9p.67_CORRECTION.ipynb)
 ### Sélection et tri
-* Rappel : listes en compréhension[.](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src1nsi/main/S4/ListComprehension.ipynb)
+* Pour s'entraîner :
+  * [listes en compréhension](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src1nsi/main/S4/ListComprehension.ipynb)
+  * [listes à partir d'un dictionnaire](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src1nsi/main/S4/List_from_dict.ipynb)
 
 * [Sélection et Tri (notebook)](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src1nsi/main/S4/Selection_Tri_Table.ipynb)
 
