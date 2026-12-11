@@ -29,19 +29,19 @@ print()
 
 # test2 : dernière case vide
 plateau2 = [3,2,1,0,2,2]
-tour_de_jeu(plateau1, +1, 1)
+tour_de_jeu(plateau2, +1, 1)
 print(plateau2)
 print()
 
 # test3 : coup valide pour le joueur 1
-plateau3 = [1,2,3,0,2,2]
-tour_de_jeu(plateau1, +1, 0)
+plateau3 = [4,2,1,0,2,2]
+tour_de_jeu(plateau3, +1, 0)
 print(plateau3)
 print()
 
 
 # test4 : coup valide pour le joueur -1
-plateau4 = [1,2,3,0,2,2]
-tour_de_jeu(plateau1, -1, 4)
+plateau4 = [1,2,3,0,4,2]
+tour_de_jeu(plateau4, -1, 4)
 print(plateau4)
 print()
