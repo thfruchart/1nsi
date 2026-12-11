@@ -1,4 +1,4 @@
-# semi-graph-init.py
+# semis_graph_init.py
 
 # 1 # Exécuter le code une première fois et tester le clic de la souris
 
