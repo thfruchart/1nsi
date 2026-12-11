@@ -1,4 +1,4 @@
-# semis-console-init.py
+# semis_console_OK.py
 
 #           SSSS    EEEEE  MMM     MMM  III    SSSS
 #         SSS       EE     MMMMM MMMMM  III  SSS
