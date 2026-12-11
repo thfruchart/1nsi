@@ -86,27 +86,7 @@ def update():
         print("case n°", i)
         tour_de_jeu(plateau, +1, i)
 
-    # TEST 0 : les entiers tous à 0
-    if pyxel.btnr(pyxel.KEY_KP_0):
-        for i in range(NB_CASES):
-            plateau[i] = 0
-        print(plateau)
-    # TEST 1 : les entiers de 1 à NB_CASE
-    if pyxel.btnr(pyxel.KEY_KP_1):
-        for i in range(NB_CASES):
-            plateau[i] = i+1
-        print(plateau)
-    # TEST 2 : toutes les cases avec 2 grains
-    if pyxel.btnr(pyxel.KEY_KP_2):
-        for i in range(NB_CASES):
-            plateau[i] = 2
-        print(plateau)
     
-    
-       
-    
-
-
 # =========================================================
 # == DRAW
 # =========================================================
